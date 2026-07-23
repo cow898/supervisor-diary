@@ -1,0 +1,27 @@
+{
+  "name": "监理日记",
+  "short_name": "监理日记",
+  "description": "面向工程监理人员的移动端记事工具",
+  "version": "1.0.0",
+  "packageId": "com.supervisor.diary",
+  "author": "监理日记团队",
+  "homepage": "https://supervisor-diary.app",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Static site, no build needed'",
+    "cap:init": "npx cap init '监理日记' com.supervisor.diary --web-dir .",
+    "cap:add:android": "npx cap add android",
+    "cap:add:ios": "npx cap add ios",
+    "cap:sync": "npx cap sync",
+    "cap:open:android": "npx cap open android",
+    "cap:open:ios": "npx cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^5.0.0",
+    "@capacitor/cli": "^5.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^5.0.0",
+    "@capacitor/ios": "^5.0.0"
+  }
+}
